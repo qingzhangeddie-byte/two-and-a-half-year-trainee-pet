@@ -1,6 +1,6 @@
-# 两年半练习生
+# 两年半练习生 Codex Pet｜唱跳 Rap 篮球像素桌面宠物
 
-两年半练习生是一个原创像素风 Codex 桌面宠物。它的核心气质是：中文互联网梗感、篮球动作、背影肩膀顶、坐在电脑前认真又有点偷懒地开工。
+两年半练习生是一个原创像素风 Codex 桌面宠物。它的核心气质是：两年半练习生梗感、唱跳 Rap、唱跳rap、篮球动作、背影肩膀顶、坐在电脑前认真又有点偷懒地开工。
 
 当前版本：`0.1.0`
 
@@ -19,6 +19,10 @@
 - 不加入平台水印、经纪公司名称或粉圈攻击性文案。
 
 完整说明见 [NOTICE.md](NOTICE.md)。
+
+## 搜索关键词
+
+两年半练习生, 唱跳 Rap, 唱跳rap, 篮球, 篮球梗, 桌面宠物, 像素宠物, Codex pet, desktop pet, pixel pet, two-and-a-half-year trainee, two and a half year trainee, rap dance, basketball dance, Chinese meme pet
 
 ## 预览
 

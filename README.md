@@ -1,10 +1,10 @@
-# 两年半练习生 / Two-and-a-Half-Year Trainee Pet
+# 两年半练习生 Codex Pet｜唱跳 Rap 篮球像素桌面宠物
 
 中文完整版: [README.zh-CN.md](README.zh-CN.md)
 
-一个原创像素风 Codex 桌面宠物：背对镜头坐在电脑前敲键盘，屏幕里有绿色终端雨；鼠标悬停时会转入夸张的肩膀顶动作；等待确认时会跳起来偷懒招手。
+一个原创像素风 Codex 桌面宠物：两年半练习生梗感、唱跳 Rap、篮球动作、背影肩膀顶、坐在电脑前敲键盘，屏幕里有绿色终端雨；鼠标悬停时会转入夸张的肩膀顶动作；等待确认时会跳起来偷懒招手。
 
-An original pixel-style desktop pet for Codex custom pet workflows: a back-facing coding trainee with green terminal rain, exaggerated shoulder-push dance energy, basketball-dribble motion, and lazy approval-wave moments.
+An original pixel-style desktop pet for Codex custom pet workflows: a two-and-a-half-year trainee meme-inspired coding pet with rap-dance energy, basketball motion, green terminal rain, exaggerated shoulder-push movement, and lazy approval-wave moments.
 
 Current version: `0.1.0`
 
@@ -17,6 +17,10 @@ Current version: `0.1.0`
 This project turns Chinese internet meme energy into a clean, installable, open-source desktop pet package. It keeps the playful trainee, basketball, shoulder-push, and coding-at-work feeling without using real-person names, video frames, or identity claims.
 
 See [NOTICE.md](NOTICE.md) before redistributing modified versions.
+
+## Keywords / 搜索关键词
+
+两年半练习生, 唱跳 Rap, 唱跳rap, 篮球, 篮球梗, 桌面宠物, 像素宠物, Codex pet, desktop pet, pixel pet, two-and-a-half-year trainee, two and a half year trainee, rap dance, basketball dance, Chinese meme pet
 
 ## Preview / 预览
 
