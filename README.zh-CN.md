@@ -2,7 +2,7 @@
 
 两年半练习生是一个原创像素风 Codex 桌面宠物。它的核心气质是：两年半练习生梗感、唱跳 Rap、唱跳rap、篮球动作、背影肩膀顶、坐在电脑前认真又有点偷懒地开工。
 
-当前版本：`0.1.0`
+当前版本：`0.1.1`
 
 ![预览](assets/preview-showcase.gif)
 
@@ -81,13 +81,17 @@ pets/two-and-a-half-year-trainee/
 
 ```bash
 ./scripts/validate-local.sh
+./scripts/check-project.sh
 ```
 
 生成发布 ZIP：
 
 ```bash
 ./scripts/package-release.sh
+./scripts/check-project.sh
 ```
+
+每次 push 和 pull request 也会通过 GitHub Actions 自动校验。
 
 ## 动作状态
 
@@ -116,6 +120,8 @@ pets/two-and-a-half-year-trainee/
 - 文档翻译或 README 优化。
 
 提交动画改动时，请同时更新 `assets/` 下的预览 GIF，并确保 spritesheet 仍然是透明背景、尺寸正确、单元格对齐。
+
+贡献规则和校验命令见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
 ## 许可证
 

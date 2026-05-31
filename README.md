@@ -6,7 +6,7 @@
 
 An original pixel-style desktop pet for Codex custom pet workflows: a two-and-a-half-year trainee meme-inspired coding pet with rap-dance energy, basketball motion, green terminal rain, exaggerated shoulder-push movement, and lazy approval-wave moments.
 
-Current version: `0.1.0`
+Current version: `0.1.1`
 
 ![Showcase](assets/preview-showcase.gif)
 
@@ -120,13 +120,17 @@ Run local validation:
 
 ```bash
 ./scripts/validate-local.sh
+./scripts/check-project.sh
 ```
 
 Build a release ZIP:
 
 ```bash
 ./scripts/package-release.sh
+./scripts/check-project.sh
 ```
+
+Continuous validation also runs on GitHub Actions for every push and pull request.
 
 ## Contributing / 参与贡献
 
@@ -139,6 +143,8 @@ Good contributions should preserve the project boundary:
 - run a visual review before opening a PR.
 
 欢迎提交动作优化、像素风统一、安装脚本、文档翻译或 Codex pet 兼容性改进。请保持原创边界，不要加入真人姓名、经纪公司名、视频截图或平台水印。
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution rules and validation commands.
 
 ## License / 许可证
 

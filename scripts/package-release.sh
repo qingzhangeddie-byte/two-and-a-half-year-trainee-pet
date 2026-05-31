@@ -6,9 +6,10 @@ VERSION="$(tr -d '[:space:]' < "$ROOT_DIR/VERSION")"
 NAME="two-and-a-half-year-trainee-pet"
 DIST_DIR="$ROOT_DIR/dist"
 ARCHIVE="$DIST_DIR/$NAME-v$VERSION.zip"
+CHECKSUMS="$DIST_DIR/checksums.txt"
 
 mkdir -p "$DIST_DIR"
-rm -f "$ARCHIVE"
+rm -f "$DIST_DIR/$NAME-v"*.zip "$CHECKSUMS"
 
 (
   cd "$ROOT_DIR"
@@ -23,3 +24,10 @@ rm -f "$ARCHIVE"
 )
 
 echo "Wrote $ARCHIVE"
+
+(
+  cd "$DIST_DIR"
+  shasum -a 256 "$(basename "$ARCHIVE")" > "$CHECKSUMS"
+)
+
+echo "Wrote $CHECKSUMS"

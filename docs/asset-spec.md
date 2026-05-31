@@ -5,7 +5,7 @@
 - Repository slug: `two-and-a-half-year-trainee-pet`
 - Pet id: `two-and-a-half-year-trainee`
 - Display name: `两年半练习生 / Two-and-a-Half-Year Trainee`
-- Current version: `0.1.0`
+- Current version: `0.1.1`
 - License: MIT
 
 ## Spritesheet / 精灵图
