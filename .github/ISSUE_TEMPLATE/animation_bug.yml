@@ -1,0 +1,32 @@
+name: Animation bug
+description: Report a broken frame, wrong state, or install problem.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - idle / 待机
+        - hover / 悬停
+        - waiting / 等待确认
+        - movement / 移动
+        - install / 安装
+        - documentation / 文档
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the visible problem and attach a screenshot or GIF if possible.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+      description: What should the pet do instead?
+    validations:
+      required: false

@@ -1,0 +1,19 @@
+{
+  "name": "two-and-a-half-year-trainee-pet",
+  "displayName": "两年半练习生 / Two-and-a-Half-Year Trainee Pet",
+  "version": "0.1.0",
+  "license": "MIT",
+  "petId": "two-and-a-half-year-trainee",
+  "packagePath": "pets/two-and-a-half-year-trainee",
+  "spritesheet": {
+    "path": "pets/two-and-a-half-year-trainee/spritesheet.webp",
+    "format": "WEBP",
+    "mode": "RGBA",
+    "width": 1536,
+    "height": 1872,
+    "columns": 8,
+    "rows": 9,
+    "cellWidth": 192,
+    "cellHeight": 208
+  }
+}
